@@ -1,5 +1,5 @@
 # Customer user story
-* In the existing system, customers have a ambiguity in uploading the files and cannot ensure their security.
+* In the existing system, customers have an ambiguity in uploading the files and cannot ensure their security.
 * Customers generally send their files either in WhatsApp or through Gmail.
 * In the proposed system, customers can directly upload any type of files through our application.
 # Process flow:
